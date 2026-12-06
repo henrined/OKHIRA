@@ -1,0 +1,18 @@
+# doctrine/interdits.txt — motifs interdits (R-036)
+# Une règle par ligne. re: expression régulière Python, lit: texte littéral (insensible à la casse).
+# Toute ligne vide ou commençant par # est ignorée.
+
+# Emoji et pictogrammes décoratifs
+re:[\U0001F300-\U0001FAFF\u2600-\u27BF\uFE0F]
+
+# Texte éditorial entre crochets
+re:\[(?:chapitre|tome|section|partie|collection)[^\]]*\]
+
+# Formules promotionnelles et superlatifs
+re:(?i)\b(?:incontournable|révolutionnaire|inégalé|exceptionnel|magique|ultime|incroyable|époustouflant)\b
+re:(?i)\bla plus (?:puissante|efficace|performante|complète) de\b
+re:(?i)\ble meilleur (?:du monde|de tous)\b
+re:(?i)\bgame[- ]changer\b
+
+# Noms retirés par décision
+lit:Feynman

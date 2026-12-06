@@ -1,0 +1,15 @@
+# doctrine/abreviations.txt — liste fermée des abréviations autorisées (R-020)
+# Toute autre abréviation est refusée par le script de contrôle.
+n°
+p.
+pp.
+fig.
+tab.
+chap.
+éq.
+cf.
+etc.
+vol.
+éd.
+et al.
+env.

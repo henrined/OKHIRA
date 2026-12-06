@@ -1,0 +1,9 @@
+# doctrine/unites.yml — liste fermée des unités autorisées (R-027, ISO 80000-1)
+# Symboles en romain, sans point ni pluriel (R-026).
+base: [m, kg, s, A, K, mol, cd]
+derivees: [Hz, N, Pa, J, W, C, V, F, "Ω", S, Wb, T, H, "°C", lm, lx, Bq, Gy, Sv, kat]
+acceptees: [min, h, d, L, t, ha, "°", eV, Da, u]
+sans_dimension: ["%", "‰", ppm, ppb]
+prefixes: [Q, R, Y, Z, E, P, T, G, M, k, h, da, d, c, m, "µ", n, p, f, a, z, y, r, q]
+# Exemples refusés : °F, lb, pound, livre, gallon, inch, pouce, mile, kgs (pluriel), Kg (casse)
+refusees: ["°F", lb, lbs, oz, gal, in, ft, mi, kgs, Kg]

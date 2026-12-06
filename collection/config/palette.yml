@@ -1,0 +1,20 @@
+# config/palette.yml — une couleur distincte par tome (R-038)
+# Proposition générée : 11 teintes réparties sur le cercle chromatique plus un gris-noir, contraste sur blanc >= 4,5:1.
+# Tu peux réattribuer les couleurs aux tomes, mais le test d'unicité (écart de couleur et écart de teinte) doit continuer à passer.
+seuils:
+  contraste_min: 4.5
+  delta_e_min: 22
+  ecart_teinte_min_degres: 32
+tomes:
+  tome-01: { couleur: "#632121", titre: "Tome I — Fondations mathématiques et Python" }
+  tome-02: { couleur: "#26735E", titre: "Tome II — Statistique descriptive" }
+  tome-03: { couleur: "#541C3B", titre: "Tome III — Probabilités" }
+  tome-04: { couleur: "#427326", titre: "Tome IV — Échantillonnage et inférence statistique" }
+  tome-05: { couleur: "#23143D", titre: "Tome V — Régression et modélisation statistique" }
+  tome-06: { couleur: "#4D3519", titre: "Tome VI — Statistiques avancées" }
+  tome-07: { couleur: "#215163", titre: "Tome VII — Python statistique professionnel" }
+  tome-08: { couleur: "#2E2E2E", titre: "Tome VIII — Devenir autonome en statistiques" }
+  tome-09: { couleur: "#143D1C", titre: "Tome IX — Statistiques appliquées au QHSE" }
+  tome-10: { couleur: "#65246B", titre: "Tome X — Maîtrise statistique des procédés et qualité" }
+  tome-11: { couleur: "#4F541C", titre: "Tome XI — Analyse des risques, sécurité et environnement par les données" }
+  tome-12: { couleur: "#2B3B82", titre: "Tome XII — Data QHSE, automatisation, prédiction et décision" }
